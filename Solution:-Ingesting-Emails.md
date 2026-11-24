@@ -15,7 +15,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 <img width="658" height="912" alt="image" src="https://github.com/user-attachments/assets/8407a736-e77b-474f-896b-88a39d9bb328" />
 
 **Pros:**
-- Gives us a path off of Front
+- Less tied to Front
 
 **Cons:**
 - More infra to maintain
@@ -34,7 +34,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 - Front API client and credentials already configured (we pull invoices from Front API today)
 
 **Cons:**
-- Tied to Front
+- More tied to Front
 
 ## Decision
 
