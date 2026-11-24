@@ -31,7 +31,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 **Pros:**
 - CS replies included in endpoint
 - Front conversation is a 'thread' entity to classify reasons through AI
-- Front API client and credentials already configured
+- Front API client and credentials already configured (we pull invoices this way already)
 
 **Cons:**
 - Tied to Front
