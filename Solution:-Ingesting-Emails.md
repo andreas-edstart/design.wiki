@@ -34,3 +34,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 
 **Cons:**
 - Tied to Front
+
+## Decision
+
+-
