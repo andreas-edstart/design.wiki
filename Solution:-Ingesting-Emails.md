@@ -27,6 +27,10 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 
 <img width="643" height="609" alt="image" src="https://github.com/user-attachments/assets/12c74f84-690a-4b7c-85b6-235b99a20ad0" />
 
+Note: We are tied to Front today for invoice processing; 25% of single invoices take this flow
+
+<img width="637" height="242" alt="image" src="https://github.com/user-attachments/assets/069fba68-17ee-4894-8985-836fe367d171" />
+
 **Pros:**
 - CS replies included in endpoint
 - Front conversation is a 'thread' entity to classify reasons through AI
