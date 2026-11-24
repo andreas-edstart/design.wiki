@@ -35,9 +35,6 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 **Cons:**
 - More tied to Front
 
-Note: this flow exists today for Front plugin:
-<img width="645" height="249" alt="image" src="https://github.com/user-attachments/assets/f039de0a-3d5c-4538-be63-d7f253afef97" />
-
 ## Decision
 
 > tbd
