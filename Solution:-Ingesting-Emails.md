@@ -15,7 +15,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 <img width="658" height="912" alt="image" src="https://github.com/user-attachments/assets/8407a736-e77b-474f-896b-88a39d9bb328" />
 
 **Pros:**
-- Stop using Front which is expensive
+- Gives us a path off of Front
 
 **Cons:**
 - More infra to maintain
