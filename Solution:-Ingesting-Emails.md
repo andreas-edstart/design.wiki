@@ -25,7 +25,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 
 ### Proposal 2: Front API
 
-<img width="648" height="740" alt="image" src="https://github.com/user-attachments/assets/052e25f0-77ae-47cd-b2d2-8c5b1e65110f" />
+<img width="643" height="609" alt="image" src="https://github.com/user-attachments/assets/12c74f84-690a-4b7c-85b6-235b99a20ad0" />
 
 **Pros:**
 - CS replies included in endpoint
@@ -34,6 +34,9 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 
 **Cons:**
 - More tied to Front
+
+Note: this flow exists today for Front plugin:
+<img width="645" height="249" alt="image" src="https://github.com/user-attachments/assets/f039de0a-3d5c-4538-be63-d7f253afef97" />
 
 ## Decision
 
