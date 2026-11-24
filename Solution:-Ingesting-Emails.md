@@ -21,6 +21,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 - More infra to maintain
 - No backfill support
 - No 'thread' entity makes AI classification is difficult
+- Workflow service consumes job queue slot
 - Front 'Auto-BCC' rule needed to capture CS replies (feels clunky?)
 
 ### Proposal 2: Front API
