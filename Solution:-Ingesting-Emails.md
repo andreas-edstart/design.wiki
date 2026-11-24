@@ -12,7 +12,7 @@ But, our customer emails an replies are not stored against an account or school,
 
 Use the built SES integration. We need a global Front auto-bcc rule that bcc's all our replies to SES.
 
-<img width="658" height="912" alt="image" src="https://github.com/user-attachments/assets/8407a736-e77b-474f-896b-88a39d9bb328" />
+<img width="649" height="922" alt="image" src="https://github.com/user-attachments/assets/18fb0659-0bb9-4033-925c-c6997d75eb68" />
 
 **Pros:**
 - Less tied to Front
@@ -21,12 +21,11 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 - More infra to maintain
 - No backfill support
 - No 'thread' entity makes AI classification is difficult
-- Workflow service consumes a job slot
 - Front 'Auto-BCC' rule needed to capture CS replies (feels clunky?)
 
 ### Proposal 2: Front API
 
-<img width="649" height="692" alt="image" src="https://github.com/user-attachments/assets/e606568e-261d-49a6-963e-162b1846e695" />
+<img width="648" height="740" alt="image" src="https://github.com/user-attachments/assets/052e25f0-77ae-47cd-b2d2-8c5b1e65110f" />
 
 **Pros:**
 - CS replies included in endpoint
