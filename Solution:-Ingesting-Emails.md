@@ -20,7 +20,7 @@ Use the built SES integration. We need a global Front auto-bcc rule that bcc's a
 **Cons:**
 - More infra to maintain
 - No backfill support
-- No 'thread' entity makes AI classification is difficult
+- No 'thread' entity makes AI classification repeat
 - Front 'Auto-BCC' rule needed to capture CS replies (feels clunky?)
 
 ### Proposal 2: Front API
